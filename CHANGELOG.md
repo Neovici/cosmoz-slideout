@@ -1,5 +1,11 @@
 # @neovici/cosmoz-slideout
 
+## 2.0.1
+
+### Patch Changes
+
+- 4fde387: Relax `@pionjs/pion` dependency to `^2.16.2` so consumers can deduplicate it to a single copy (an exact pin forced a nested duplicate alongside other packages using `^2.x` ranges).
+
 ## 2.0.0
 
 ### Major Changes
