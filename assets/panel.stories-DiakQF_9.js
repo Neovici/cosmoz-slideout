@@ -1,7 +1,7 @@
-import{i as e}from"./preload-helper-B45gAKPr.js";import{dt as t,mt as n,pt as r,ut as i}from"./iframe-ZQZcm3_E.js";import{b as a,t as o,x as s,y as c}from"./cosmoz-slideout-panel-Dfq-x_xt.js";import{n as l,r as u,t as d}from"./story-docs-CVcPOcP0.js";import{i as f,n as p,r as m,t as h}from"./chrome-BycPpYic.js";import{t as g}from"./cosmoz-slideout-BQOLIm6Z.js";import{i as _,r as v,t as y}from"./arg-types-BmyTjPTH.js";var b,x,S,C,w,T,E;e((()=>{c(),n(),a(),g(),o(),v(),m(),l(),{expect:b,waitFor:x}=__STORYBOOK_MODULE_TEST__,S=(e,t,n)=>{let a=Number(e.rows??0);return r`
+import{i as e}from"./preload-helper-B45gAKPr.js";import{dt as t,mt as n,pt as r,ut as i}from"./iframe-BB9xmS2p.js";import{_ as a,t as o,v as s,y as c}from"./cosmoz-slideout-panel-BHS4hyiE.js";import{n as l,r as u,t as d}from"./story-docs-CVcPOcP0.js";import{i as f,n as p,r as m,t as h}from"./chrome-CH8cwJk6.js";import{t as g}from"./cosmoz-slideout-BW55Ry_N.js";import{i as _,r as v,t as y}from"./arg-types-BmyTjPTH.js";var b,x,S,C,w,T,E;e((()=>{a(),n(),s(),g(),o(),v(),m(),l(),{expect:b,waitFor:x}=__STORYBOOK_MODULE_TEST__,S=(e,t,n)=>{let a=Number(e.rows??0);return r`
 		<cosmoz-slideout
 			.opened=${t}
-			aria-label=${s(e[`aria-label`])}
+			aria-label=${c(e[`aria-label`])}
 			?full-screen=${e[`full-screen`]}
 			?no-escape=${e[`no-escape`]}
 			style=${`--cosmoz-slideout-width: ${e.width};`}

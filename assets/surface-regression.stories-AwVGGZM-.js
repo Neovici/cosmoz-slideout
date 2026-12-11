@@ -1,4 +1,4 @@
-import{i as e}from"./preload-helper-B45gAKPr.js";import{dt as t,mt as n,pt as r}from"./iframe-ZQZcm3_E.js";import{t as i,y as a}from"./cosmoz-slideout-panel-Dfq-x_xt.js";import{n as o,r as s}from"./chrome-BycPpYic.js";import{t as c}from"./cosmoz-slideout-BQOLIm6Z.js";var l,u,d,f,p,m,h,g;e((()=>{a(),n(),c(),i(),s(),{expect:l,waitFor:u}=__STORYBOOK_MODULE_TEST__,d={title:`CosmozSlideout`,component:`cosmoz-slideout`,tags:[`!autodocs`]},f={render:()=>{let e=document.createElement(`div`),n=!1,i=()=>t(r`
+import{i as e}from"./preload-helper-B45gAKPr.js";import{dt as t,mt as n,pt as r}from"./iframe-BB9xmS2p.js";import{_ as i,t as a}from"./cosmoz-slideout-panel-BHS4hyiE.js";import{n as o,r as s}from"./chrome-CH8cwJk6.js";import{t as c}from"./cosmoz-slideout-BW55Ry_N.js";var l,u,d,f,p,m,h,g;e((()=>{i(),n(),c(),a(),s(),{expect:l,waitFor:u}=__STORYBOOK_MODULE_TEST__,d={title:`CosmozSlideout`,component:`cosmoz-slideout`,tags:[`!autodocs`]},f={render:()=>{let e=document.createElement(`div`),n=!1,i=()=>t(r`
 					<cosmoz-slideout
 						aria-label="Supplier #4021"
 						.opened=${n}
